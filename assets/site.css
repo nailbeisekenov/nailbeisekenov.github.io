@@ -182,7 +182,7 @@ figcaption {
   place-items: center;
   width: 2.25rem;
   height: 2.25rem;
-  margin: -0.4rem -0.5rem -0.4rem 0;
+  margin: -0.4rem 0;
   border: 1px solid var(--line);
   border-radius: 50%;
 }
@@ -553,7 +553,6 @@ figcaption {
   text-decoration: underline;
 }
 .card .when {
-  margin-top: auto;
   padding: 0.15rem 0.75rem 0.6rem;
 }
 #ongoing .card {
@@ -564,9 +563,6 @@ figcaption {
 }
 #ongoing .card > span {
   padding-inline: 1rem;
-}
-#ongoing .when {
-  margin: 0;
 }
 .about {
   padding-bottom: 0.7rem;
