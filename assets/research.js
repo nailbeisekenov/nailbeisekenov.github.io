@@ -11,6 +11,10 @@
     if (!topic) return;
     if (current !== topic) {
       current = topic;
+      // load the picture at once, a window opened from a direct link can miss the lazy loading
+      topic.querySelectorAll("img").forEach(function (img) {
+        img.loading = "eager";
+      });
       topic.showModal();
       topic.lastElementChild.focus({ preventScroll: true });
     }
