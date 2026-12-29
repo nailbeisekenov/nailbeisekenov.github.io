@@ -51,9 +51,9 @@
     <main id="main" class="wrap wide broad dense">
       <h1>Research</h1>
       <p>
-        Two marshes can look much the same in a single satellite image. At one site, productivity may be recovering
-        after a storm. At the other, it may have been declining for years. I study how much of that difference we can
-        detect from space and whether it helps us anticipate a tipping point.
+        I use satellite images, field data, and machine learning to study how land and water change. My current work is
+        on tidal wetlands in the United States. Other projects cover soils, crops, and lakes in Kazakhstan, Japan, and
+        Togo.
       </p>
       <div class="board">
         <section id="ongoing">
@@ -100,9 +100,16 @@
               >
             </li>
             <li>
+              <a class="card" href="#imantau"
+                ><img src="/assets/img/work/imantau-card.webp" width="576" height="360" alt="" /><span class="t"
+                  >Lake tourism and water quality</span
+                ><span class="when">2026</span></a
+              >
+            </li>
+            <li>
               <a class="card" href="#soil-carbon"
                 ><img src="/assets/img/work/soil-carbon-card.webp" width="576" height="360" alt="" /><span class="t"
-                  >Soil organic carbon in Japan and Togo</span
+                  >Soil carbon in Japan and Togo</span
                 ><span class="when">2025</span></a
               >
             </li>
@@ -116,7 +123,7 @@
             <li>
               <a class="card" href="#tomato"
                 ><img src="/assets/img/work/tomato-card.webp" width="576" height="360" alt="" /><span class="t"
-                  >Finding tomatoes for harvesting robots</span
+                  >Finding tomatoes for robots</span
                 ><span class="when">2024</span></a
               >
             </li>
@@ -685,9 +692,67 @@
           </p>
         </div>
       </dialog>
+      <dialog class="topic" id="imantau" aria-labelledby="imantau-title" open>
+        <div class="topbar">
+          <h2 id="imantau-title">Lake tourism and water quality</h2>
+          <button class="close" type="button" hidden aria-label="Close">
+            <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" /></svg>
+          </button>
+        </div>
+        <div class="body brief">
+          <p class="when"><i>Tourism Recreation Research</i>, 2026</p>
+          <ul class="go">
+            <li><a href="https://doi.org/10.1080/02508281.2026.2714508">Read the paper</a></li>
+            <li class="muted">Data on request</li>
+          </ul>
+          <div class="two">
+            <figure>
+              <img
+                src="/assets/img/work/imantau.webp"
+                width="960"
+                height="720"
+                loading="lazy"
+                alt="Satellite image of green forest and brown fields with several blue lakes. Pale swirls run through the largest lake in the lower left."
+              />
+              <figcaption>
+                Lakes Shalkar (top) and Imantau (lower left) in June 2024. The water colors are stretched to show
+                patterns and are not measured values. Contains modified Copernicus Sentinel data 2024.
+              </figcaption>
+            </figure>
+            <div>
+              <h3>Question</h3>
+              <p>
+                Imantau and Shalkar are two resort lakes in northern Kazakhstan, and the number of summer guests there
+                grew by about 50% from 2020 to 2024. How does the quality of the water limit the number of people the
+                lakes can take?
+              </p>
+              <h3>What we did</h3>
+              <p>
+                We put together water samples from both lakes, Sentinel-2 images from April to October 2024, and
+                official tourism statistics. The images showed how the amount of particles in the water changed through
+                the season.
+              </p>
+            </div>
+          </div>
+          <h3>What we found</h3>
+          <p>
+            The two lakes need different rules. Shalkar is shallow and salty, and its water held more particles
+            throughout the season. Imantau is deeper and more stable. We suggest limits on visitor numbers that follow
+            the state of the water, better wastewater treatment, and shoreline protection. We could check the satellite
+            values against only two field samples, so they need more testing. Moldir Seitkazy and I designed the study,
+            wrote the code, and wrote the first draft.
+          </p>
+          <p class="muted ref">
+            Aktymbayeva, A., <strong>Beisekenov, N.</strong>, Kozak, M., Seitkazy, M., Taukebayeva, M., Serzhanuly, D.,
+            Nuruly, Y., &amp; Sapiyeva, A. (2026). Sustainable lake-resort tourism under water-quality constraints: an
+            integrated monitoring-carrying-capacity framework for destination management.
+            <i>Tourism Recreation Research</i>.
+          </p>
+        </div>
+      </dialog>
       <dialog class="topic" id="soil-carbon" aria-labelledby="soil-carbon-title" open>
         <div class="topbar">
-          <h2 id="soil-carbon-title">Soil organic carbon in Japan and Togo</h2>
+          <h2 id="soil-carbon-title">Soil carbon in Japan and Togo</h2>
           <button class="close" type="button" hidden aria-label="Close">
             <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" /></svg>
           </button>
@@ -795,7 +860,7 @@
       </dialog>
       <dialog class="topic" id="tomato" aria-labelledby="tomato-title" open>
         <div class="topbar">
-          <h2 id="tomato-title">Finding tomatoes for harvesting robots</h2>
+          <h2 id="tomato-title">Finding tomatoes for robots</h2>
           <button class="close" type="button" hidden aria-label="Close">
             <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" /></svg>
           </button>
