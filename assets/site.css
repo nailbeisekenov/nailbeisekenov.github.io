@@ -516,6 +516,12 @@ figcaption {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
+/* ongoing work stands on its own tinted panel */
+#ongoing {
+  padding: 0.9rem 1rem 1rem;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 11%, var(--bg));
+}
 .cards li {
   display: grid;
 }
@@ -525,6 +531,7 @@ figcaption {
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 8px;
+  background: var(--bg);
   color: var(--ink);
   font-size: 0.97rem;
   line-height: 1.35;
@@ -719,7 +726,7 @@ body:has(.topic:modal) {
 }
 @media (min-width: 760px) and (max-width: 1159px) {
   .board section {
-    margin-top: 1rem;
+    margin-top: 1.4rem;
   }
   .board h2 {
     margin-bottom: 0.5rem;
@@ -737,8 +744,11 @@ body:has(.topic:modal) {
   }
   .board {
     display: grid;
-    grid-template-columns: minmax(0, 1.4fr) minmax(0, 3.1fr);
-    gap: 1rem;
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 3fr);
+    gap: 1.75rem;
+  }
+  #past {
+    padding-block: 0.9rem 1rem;
   }
   .board section {
     display: flex;
