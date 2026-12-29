@@ -1,11 +1,16 @@
 (function () {
   var form = document.querySelector(".filters");
   if (!form) return;
-  var items = [].slice.call(document.querySelectorAll(".pub")),
-    years = [].slice.call(document.querySelectorAll(".year"));
+  function all(selector, root) {
+    return [].slice.call((root || document).querySelectorAll(selector));
+  }
+  var items = all(".pub"),
+    years = all(".year");
   var out = document.getElementById("count"),
     reset = document.getElementById("reset"),
-    fields = ["q", "topic", "year", "type", "role"];
+    fields = ["q", "type", "role"];
+  var picked = { tags: [], year: "" };
+
   function plain(s) {
     return s
       .normalize("NFD")
@@ -13,39 +18,113 @@
       .toLowerCase();
   }
   items.forEach(function (li) {
+    li._tags = li.dataset.tags.split(", ");
+    li._year = li.closest(".year").dataset.year;
     li._text = plain(
-      li.querySelector("h3").textContent +
-        " " +
-        li.querySelector(".who").textContent +
-        " " +
-        li.querySelector(".where").textContent +
-        " " +
-        li.dataset.topic +
-        " " +
-        li.closest(".year").dataset.year
+      ["h3", ".who", ".where"]
+        .map(function (s) {
+          return li.querySelector(s).textContent;
+        })
+        .concat(li._tags, li._year)
+        .join(" ")
     );
   });
+
+  // Keywords, the most frequent first
+  var total = {};
+  items.forEach(function (li) {
+    li._tags.forEach(function (t) {
+      total[t] = (total[t] || 0) + 1;
+    });
+  });
+  var tags = Object.keys(total)
+    .sort(function (a, b) {
+      return total[b] - total[a] || a.localeCompare(b);
+    })
+    .map(function (name) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.append(name + " ", document.createElement("span"));
+      b.addEventListener("click", function () {
+        var i = picked.tags.indexOf(name);
+        if (i < 0) picked.tags.push(name);
+        else picked.tags.splice(i, 1);
+        apply(true);
+      });
+      form.querySelector(".tags").append(b);
+      return { name: name, button: b };
+    });
+
+  // One bar for each year
+  var highest = 0;
+  var bars = years
+    .map(function (y) {
+      var name = y.dataset.year,
+        n = all(".pub", y).length;
+      highest = Math.max(highest, n);
+      return { name: name, total: n };
+    })
+    .reverse()
+    .map(function (y) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.innerHTML = '<span class="n"></span><span class="bar"><i></i></span><span></span>';
+      b.lastChild.textContent = y.name;
+      b.querySelector(".bar").style.height = (3.6 * y.total) / highest + "rem";
+      b.addEventListener("click", function () {
+        picked.year = picked.year === y.name ? "" : y.name;
+        apply(true);
+      });
+      form.querySelector(".bars").append(b);
+      y.button = b;
+      return y;
+    });
+
   function apply(write) {
     var v = {};
     fields.forEach(function (f) {
       v[f] = form.elements[f].value.trim();
     });
     var words = plain(v.q).split(/\s+/).filter(Boolean),
-      n = 0;
+      n = 0,
+      byTag = {},
+      byYear = {};
     items.forEach(function (li) {
       var ok =
         words.every(function (w) {
           return li._text.indexOf(w) >= 0;
         }) &&
-        (!v.topic || li.dataset.topic === v.topic) &&
-        (!v.type || li.dataset.type === v.type) &&
-        (!v.year || li.closest(".year").dataset.year === v.year) &&
+        picked.tags.every(function (t) {
+          return li._tags.indexOf(t) >= 0;
+        }) &&
+        (!v.type || (v.type === "q1" ? "q1" in li.dataset : li.dataset.type === v.type)) &&
         (!v.role || (" " + li.dataset.role + " ").indexOf(" " + v.role + " ") >= 0);
+      if (ok) byYear[li._year] = (byYear[li._year] || 0) + 1;
+      ok = ok && (!picked.year || li._year === picked.year);
       li.hidden = !ok;
-      if (ok) n++;
+      if (!ok) return;
+      n++;
+      li._tags.forEach(function (t) {
+        byTag[t] = (byTag[t] || 0) + 1;
+      });
     });
     years.forEach(function (y) {
       y.hidden = !y.querySelector(".pub:not([hidden])");
+    });
+    tags.forEach(function (t) {
+      var on = picked.tags.indexOf(t.name) >= 0;
+      t.button.setAttribute("aria-pressed", on);
+      t.button.disabled = !on && !byTag[t.name];
+      t.button.lastChild.textContent = byTag[t.name] || 0;
+    });
+    bars.forEach(function (y) {
+      var k = byYear[y.name] || 0,
+        on = picked.year === y.name;
+      y.button.setAttribute("aria-pressed", on);
+      y.button.setAttribute("aria-label", y.name + ", " + k + (k === 1 ? " publication" : " publications"));
+      y.button.disabled = !on && !k;
+      y.button.firstChild.textContent = k;
+      y.button.querySelector("i").style.height = (100 * k) / y.total + "%";
     });
     out.textContent =
       n === items.length
@@ -53,22 +132,35 @@
         : n
         ? n + " of " + items.length + " publications"
         : "No publication matches these filters.";
-    var active = fields.some(function (f) {
-      return v[f];
-    });
-    reset.hidden = !active;
+    reset.hidden =
+      !picked.year &&
+      !picked.tags.length &&
+      !fields.some(function (f) {
+        return v[f];
+      });
     if (write) {
       var p = new URLSearchParams();
       fields.forEach(function (f) {
         if (v[f]) p.set(f, v[f]);
       });
+      if (picked.year) p.set("year", picked.year);
+      picked.tags.forEach(function (t) {
+        p.append("keyword", t);
+      });
       var s = p.toString();
       history.replaceState(null, "", s ? "?" + s : location.pathname);
     }
   }
+
   var start = new URLSearchParams(location.search);
   fields.forEach(function (f) {
     if (start.get(f)) form.elements[f].value = start.get(f);
+  });
+  picked.tags = start.getAll("keyword").filter(function (t) {
+    return total[t];
+  });
+  bars.forEach(function (y) {
+    if (start.get("year") === y.name) picked.year = y.name;
   });
   form.hidden = false;
   form.addEventListener("input", function () {
@@ -78,19 +170,20 @@
     e.preventDefault();
   });
   reset.addEventListener("click", function () {
-    form.reset();
     fields.forEach(function (f) {
       form.elements[f].value = "";
     });
+    picked = { tags: [], year: "" };
     apply(true);
     form.elements.q.focus();
   });
-  document.querySelectorAll(".copy").forEach(function (b) {
+
+  all(".copy").forEach(function (b) {
     b.hidden = false;
     b.addEventListener("click", function () {
       var li = b.closest(".pub"),
         text = [
-          li.querySelector(".who").textContent + " (" + li.closest(".year").dataset.year + ").",
+          li.querySelector(".who").textContent + " (" + li._year + ").",
           li.querySelector("h3").textContent + ".",
           li.querySelector(".where").textContent,
           li.querySelector("h3 a").href,

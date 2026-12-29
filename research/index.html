@@ -44,7 +44,7 @@
             <li><a href="/cv/">CV</a></li>
           </ul>
         </nav>
-        <button class="theme" type="button" hidden>Dark</button>
+        <button class="theme" type="button" hidden></button>
       </div>
     </header>
     <main id="main" class="wrap">
@@ -54,8 +54,9 @@
         in U.S. tidal wetlands and how early it can be seen from space.
       </p>
 
-      <section id="tide">
-        <h2>TIDE: Tipping points In Dynamic Estuaries</h2>
+      <section id="ongoing">
+        <h2>Ongoing</h2>
+        <h3 id="tide">TIDE: Tipping points In Dynamic Estuaries</h3>
         <p>
           <a href="https://tidal-tipping.com/">TIDE</a> is a public web map of the tidal wetlands of the conterminous
           United States. It shows where they have tipped, meaning that the vegetation declined and did not recover, and
@@ -146,6 +147,21 @@
             </div>
           </details>
         </figure>
+        <figure class="shot">
+          <a href="https://tidal-tipping.com/?layer=forecast&amp;year=2050&amp;lat=29.30&amp;lon=-90.75&amp;z=9">
+            <img
+              src="/assets/img/tide-louisiana.webp"
+              width="1560"
+              height="1020"
+              loading="lazy"
+              alt="TIDE web map of the Louisiana coast. Many wetlands around Houma have a 25 to 50% predicted chance of tipping by 2050. East of New Orleans the chance is mostly lower."
+            />
+          </a>
+          <figcaption>
+            The TIDE map of the Louisiana coast. The color shows the predicted chance that a wetland pixel tips by 2050.
+            Click the image to open this view.
+          </figcaption>
+        </figure>
         <p>
           I tested the second model on past dates, from 2009 to 2020. The tenth of the area that it ranked highest held
           38% of the area that tipped within the next three years. Chance would give 10%. In areas left out of the
@@ -156,75 +172,181 @@
           Team: Nail Beisekenov, Rusty A. Feagin, Claire Legaspi, Wenzhe Jiao, Raymond G. Najjar and Maria Herrmann.
           Funded by NASA, award 80NSSC25K7426 (2025–2027), principal investigator Rusty A. Feagin.
         </p>
-      </section>
-
-      <section id="coast">
-        <h2>Other coastal work</h2>
-        <ul class="list">
+        <ul class="list work">
           <li>
-            <h3>Early warning from Sentinel-2</h3>
-            <p>
-              With Claire Legaspi, Rusty Feagin and Wenzhe Jiao I worked on a model that separates wetlands about to tip
-              from stable ones, using image indices and measures of patches and edges.
-              <a href="https://doi.org/10.1016/j.ecss.2026.110399">Paper</a>
-            </p>
-          </li>
-          <li>
-            <h3>Nature-based shoreline protection</h3>
-            <p>
-              A Delft3D model compares a sand engine, living shorelines and a reef as ways to protect the Sand Point
-              Peninsula and Keller Bay, Texas. <a href="https://doi.org/10.1061/JWPED5.WWENG-2481">Paper</a>,
-              <a href="https://doi.org/10.5281/zenodo.20292809">supplement</a>
-            </p>
-          </li>
-          <li>
-            <h3>Water and salinity in small marshes</h3>
-            <p>
-              A modified ICM-Hydro model gives daily water level and salinity in marshes with few gauges. The example is
-              a marsh on Hynes Bay, Texas. <a href="https://beisekenovnail.github.io/icm-coastal-marsh-model/">Map</a>,
-              <a href="https://github.com/beisekenovnail/icm-coastal-marsh-model">code</a>
-            </p>
+            <a href="https://beisekenovnail.github.io/icm-coastal-marsh-model/"
+              ><img
+                src="/assets/img/work/hynes-bay.webp"
+                width="960"
+                height="720"
+                loading="lazy"
+                alt="Relief map of the marsh on Hynes Bay with its creeks and ponds. The colors go from blue inland, where the water is fresher, to red at the bay, where it is saltier."
+            /></a>
+            <div>
+              <h3>Water and salinity in small marshes</h3>
+              <p>
+                A modified ICM-Hydro model gives daily water level and salinity in marshes with few gauges. The example
+                is a marsh on Hynes Bay, Texas.
+                <a href="https://beisekenovnail.github.io/icm-coastal-marsh-model/">Map</a>,
+                <a href="https://github.com/beisekenovnail/icm-coastal-marsh-model">code</a>
+              </p>
+              <p class="note">
+                Modeled salinity on August 27, 2022, over the lidar relief of the marsh. Blue is fresher, red is
+                saltier.
+              </p>
+            </div>
           </li>
         </ul>
       </section>
 
-      <section id="crops">
-        <h2>Crops and soils</h2>
-        <ul class="list">
+      <section id="y2026">
+        <h2>2026</h2>
+        <ul class="list work">
           <li>
-            <h3>Soil organic carbon in Japan and Togo</h3>
-            <p>
-              Sentinel-1 and Sentinel-2 images and machine learning were used to map soil organic carbon under
-              conservation agriculture at two contrasting sites, Niigata and Agbelouve. The paper received the Student
-              Outstanding Paper Award of Niigata University in 2025.
-              <a href="https://doi.org/10.1016/j.atech.2025.101036">Paper</a>
-            </p>
+            <img
+              src="/assets/img/work/sentinel-2.webp"
+              width="960"
+              height="720"
+              loading="lazy"
+              alt="Map of a broken marsh crossed by straight canals. Most of the marsh is orange, which means that it was open water two years later."
+            />
+            <div>
+              <h3>Early warning from Sentinel-2</h3>
+              <p>
+                With Claire Legaspi, Rusty Feagin and Wenzhe Jiao I worked on a model that separates wetlands about to
+                tip from stable ones, using image indices and measures of patches and edges.
+                <a href="https://doi.org/10.1016/j.ecss.2026.110399">Paper</a>
+              </p>
+              <p class="note">
+                Marsh near Golden Meadow, Louisiana. Orange was marsh in 2019 and open water in 2021, green was still
+                there.
+              </p>
+            </div>
           </li>
           <li>
-            <h3>Heavy metals in farm soils</h3>
-            <p>
-              Soil samples from 34 fields of a cereal farm in eastern Kazakhstan, 2020 to 2023, were combined with
-              spatial analysis and explainable machine learning to screen fields for enrichment.
-              <a href="https://doi.org/10.3390/app16010431">Paper</a>
-            </p>
+            <img
+              src="/assets/img/work/keller-bay.webp"
+              width="960"
+              height="720"
+              loading="lazy"
+              alt="Satellite image of a narrow peninsula between two bays. Muddy orange water lies along the shore and fills most of the small bay."
+            />
+            <div>
+              <h3>Nature-based shoreline protection</h3>
+              <p>
+                A Delft3D model compares a sand engine, living shorelines and a reef as ways to protect the Sand Point
+                Peninsula and Keller Bay, Texas. <a href="https://doi.org/10.1061/JWPED5.WWENG-2481">Paper</a>,
+                <a href="https://doi.org/10.5281/zenodo.20292809">supplement</a>
+              </p>
+              <p class="note">
+                The peninsula on January 16, 2022. Orange water carries more sediment, blue water is clearer.
+              </p>
+            </div>
           </li>
           <li>
-            <h3>Yield forecasts in Kazakhstan</h3>
-            <p>
-              At East Kazakhstan Technical University I worked on forecasts for cereals, legumes, oilseeds and forage
-              crops from Sentinel-2 and Landsat-8 images and weather data.
-              <a href="https://doi.org/10.3390/agriculture13061195">Paper</a>
-            </p>
-          </li>
-          <li>
-            <h3>C3IS, a climate-risk service</h3>
-            <p>
-              A tool on Google Earth Engine that collects and shows data on climate hazards for communities.
-              <a href="https://doi.org/10.3390/rs15215160">Paper</a>
-            </p>
+            <img
+              src="/assets/img/work/heavy-metals.webp"
+              width="960"
+              height="720"
+              loading="lazy"
+              alt="False-color satellite image of farm fields north of a city on a river. Bare fields are dark red, vegetation is green."
+            />
+            <div>
+              <h3>Heavy metals in farm soils</h3>
+              <p>
+                Soil samples from 34 fields of a cereal farm in eastern Kazakhstan, 2020 to 2023, were combined with
+                spatial analysis and explainable machine learning to screen fields for enrichment.
+                <a href="https://doi.org/10.3390/app16010431">Paper</a>
+              </p>
+              <p class="note">
+                Fields north of Ust-Kamenogorsk in spring 2022, in infrared light. Bare soil is red, plants are green.
+              </p>
+            </div>
           </li>
         </ul>
       </section>
+      <section id="y2025">
+        <h2>2025</h2>
+        <ul class="list work">
+          <li>
+            <img
+              src="/assets/img/work/soil-carbon.webp"
+              width="960"
+              height="720"
+              loading="lazy"
+              alt="Radar image of the plain around Niigata at the sea. Rice fields are purple, the city is bright, the water is black."
+            />
+            <div>
+              <h3>Soil organic carbon in Japan and Togo</h3>
+              <p>
+                Sentinel-1 and Sentinel-2 images and machine learning were used to map soil organic carbon under
+                conservation agriculture at two contrasting sites, Niigata and Agbelouve. The paper received the Student
+                Outstanding Paper Award of Niigata University in 2025.
+                <a href="https://doi.org/10.1016/j.atech.2025.101036">Paper</a>
+              </p>
+              <p class="note">
+                The plain around Niigata, Japan, in Sentinel-1 radar images from April, May and August 2024. Rice fields
+                are purple because they are under water in May.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section id="y2023">
+        <h2>2023</h2>
+        <ul class="list work">
+          <li>
+            <a href="https://research-koshihikari.projects.earthengine.app/view/c3is"
+              ><img
+                src="/assets/img/work/c3is.webp"
+                width="960"
+                height="720"
+                loading="lazy"
+                alt="Heat map of Nashville. The center and the main roads glow yellow, the river and the forests are dark purple."
+            /></a>
+            <div>
+              <h3>C3IS, a climate-risk service</h3>
+              <p>
+                A tool on Google Earth Engine that shows the climate hazards of a district and how many people live with
+                them. I rewrote it in 2026, and it now covers the whole world.
+                <a href="https://research-koshihikari.projects.earthengine.app/view/c3is">App</a>,
+                <a href="https://github.com/beisekenovnail/C3IS">code</a>,
+                <a href="https://doi.org/10.3390/rs15215160">paper</a>
+              </p>
+              <p class="note">
+                Summer heat of the ground in Nashville, Tennessee, 2023 to 2025, from 27 °C in purple to 47 °C in
+                yellow.
+              </p>
+            </div>
+          </li>
+          <li>
+            <img
+              src="/assets/img/work/crop-yield.webp"
+              width="960"
+              height="720"
+              loading="lazy"
+              alt="Satellite image of farm fields in bright colors. Every field has its own color."
+            />
+            <div>
+              <h3>Yield forecasts in Kazakhstan</h3>
+              <p>
+                At East Kazakhstan Technical University I worked on forecasts for cereals, legumes, oilseeds and forage
+                crops from Sentinel-2 and Landsat-8 images and weather data.
+                <a href="https://doi.org/10.3390/agriculture13061195">Paper</a>
+              </p>
+              <p class="note">
+                Fields near Ust-Kamenogorsk in 2021. The color shows when a field was green: red in May, green in July,
+                blue in September.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <p class="muted credit">
+        I made the pictures for this page from public data in Google Earth Engine and Python. They show the study areas
+        and are not figures from the papers. They contain modified Copernicus Sentinel data (2021, 2022, 2024), Landsat
+        images from USGS, NAIP photos from USDA and lidar elevation data.
+      </p>
     </main>
     <footer class="foot">
       <div class="wrap">
