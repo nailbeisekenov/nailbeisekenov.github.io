@@ -126,12 +126,9 @@
       y.button.firstChild.textContent = k;
       y.button.querySelector("i").style.height = (100 * k) / y.total + "%";
     });
-    out.textContent =
-      n === items.length
-        ? "All " + n + " publications"
-        : n
-        ? n + " of " + items.length + " publications"
-        : "No publication matches these filters.";
+    out.textContent = n
+      ? "Showing " + n + " of " + items.length + " publications"
+      : "No publications match these filters.";
     reset.hidden =
       !picked.year &&
       !picked.tags.length &&

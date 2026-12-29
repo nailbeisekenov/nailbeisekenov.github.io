@@ -10,4 +10,12 @@
   }
   set();
   small.addEventListener("change", set);
+  function jump() {
+    if (location.hash === "#text") text.open = true;
+  }
+  jump();
+  addEventListener("hashchange", jump);
+  document.querySelector('a[href="#text"]').addEventListener("click", function () {
+    text.open = true;
+  });
 })();

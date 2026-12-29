@@ -6,7 +6,7 @@
     <title>Data and code · Nail Beisekenov</title>
     <meta
       name="description"
-      content="The TIDE web map, the U.S. tidal wetland tipping dataset on Zenodo, open code on GitHub, a patent and registered programs by Nail Beisekenov."
+      content="The TIDE web map, the U.S. tidal wetland tipping dataset on Zenodo, open code on GitHub, a patent, and registered programs by Nail Beisekenov."
     />
     <link rel="canonical" href="https://nailbeisekenov.github.io/software/" />
     <meta property="og:type" content="website" />
@@ -14,7 +14,7 @@
     <meta property="og:title" content="Data and code · Nail Beisekenov" />
     <meta
       property="og:description"
-      content="The TIDE web map, the U.S. tidal wetland tipping dataset on Zenodo, open code on GitHub, a patent and registered programs by Nail Beisekenov."
+      content="The TIDE web map, the U.S. tidal wetland tipping dataset on Zenodo, open code on GitHub, a patent, and registered programs by Nail Beisekenov."
     />
     <meta property="og:url" content="https://nailbeisekenov.github.io/software/" />
     <meta property="og:image" content="https://nailbeisekenov.github.io/assets/img/card.png" />
@@ -50,14 +50,14 @@
     <main id="main" class="wrap">
       <h1>Data and code</h1>
       <section>
-        <h2>Maps and datasets</h2>
+        <h2>Interactive maps</h2>
         <ul class="list">
           <li>
             <h3><a href="https://tidal-tipping.com/">TIDE: Tipping points In Dynamic Estuaries</a></h3>
             <p>
-              A public web map of past and predicted tipping of U.S. tidal wetlands, with documentation and
-              <a href="https://tidal-tipping.com/docs/data/">downloads</a>. The data shown on the map are on Zenodo,
-              with the files available on request.
+              Explore past changes in U.S. tidal wetlands and compare modeled risk across sites. The map is open to
+              everyone. The files behind it are on Zenodo and are available
+              <a href="https://tidal-tipping.com/docs/get-data/">on request</a>.
             </p>
             <p class="muted">
               <strong>Beisekenov, N.</strong>, Feagin, R. A., Legaspi, C., Jiao, W., Najjar, R. G., &amp; Herrmann, M.
@@ -66,27 +66,38 @@
             </p>
           </li>
           <li>
-            <h3>
-              <a href="https://doi.org/10.5281/zenodo.22035570"
-                >Data for: The detection of tipping point thresholds in U.S. tidal wetlands using machine learning</a
-              >
-            </h3>
+            <h3><a href="https://research-koshihikari.projects.earthengine.app/view/c3is">C3IS</a></h3>
             <p>
-              157,417 MODIS pixels of 250 m, 2000 to 2025, with 3,790 manual labels, predictor variables, model output,
-              the full time series and the analysis code.
+              See heat, heavy rain, drought, and river floods in any district of the world, and how many people live
+              there. A Google Earth Engine app in JavaScript.
+              <a href="https://github.com/beisekenovnail/C3IS">View code</a>
+            </p>
+          </li>
+        </ul>
+      </section>
+      <section>
+        <h2>Research datasets</h2>
+        <ul class="list">
+          <li>
+            <h3><a href="https://doi.org/10.5281/zenodo.24173555">U.S. tidal wetland data and analysis code</a></h3>
+            <p>
+              MODIS time series for 157,417 wetland pixels from 2000 to 2025, along with 3,790 manually assigned labels,
+              predictor variables, model outputs, and the code used in the analysis. All files are open.
             </p>
             <p class="muted">
               <strong>Beisekenov, N.</strong>, Feagin, R. A., Legaspi, C., Jiao, W., Najjar, R. G., &amp; Herrmann, M.
-              (2026). Version 2.0.0. Zenodo.
-              <a href="https://doi.org/10.5281/zenodo.24173555">doi:10.5281/zenodo.24173555</a>. CC BY 4.0.
+              (2026). Data for: The detection of tipping point thresholds in U.S. tidal wetlands using machine learning.
+              Version 2.0.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.24173555">doi:10.5281/zenodo.24173555</a>.
+              CC BY 4.0.
             </p>
           </li>
           <li>
-            <h3>
-              <a href="https://doi.org/10.5281/zenodo.20292809"
-                >Supplement to the Delft3D study of Sand Point and Keller Bay, Texas</a
-              >
-            </h3>
+            <h3><a href="https://doi.org/10.5281/zenodo.20292809">Delft3D supplement</a></h3>
+            <p>
+              Supplementary figures for our comparison of shoreline protection options at Sand Point and Keller Bay,
+              Texas: the field instruments and the design of the sand engine.
+              <a href="https://doi.org/10.1061/JWPED5.WWENG-2481">Read the paper</a>
+            </p>
             <p class="muted">
               Feagin, R. A., <strong>Beisekenov, N.</strong>, Osting, T., von Gynz-Guethle, L., Huff, T. P., &amp;
               Collins, G. (2026). Zenodo.
@@ -96,50 +107,42 @@
         </ul>
       </section>
       <section>
-        <h2>Code on GitHub</h2>
+        <h2>Open-source software</h2>
         <ul class="list">
-          <li>
-            <h3><a href="https://github.com/beisekenovnail/C3IS">C3IS</a></h3>
-            <p>
-              A Google Earth Engine app that shows heat, heavy rain, drought and river floods in any district of the
-              world, and how many people live there. JavaScript.
-              <a href="https://research-koshihikari.projects.earthengine.app/view/c3is">Open the app</a>
-            </p>
-          </li>
           <li>
             <h3><a href="https://github.com/beisekenovnail/icm-coastal-marsh-model">icm-coastal-marsh-model</a></h3>
             <p>
-              A modified ICM-Hydro model of daily water level, salinity and connectivity in small coastal marshes, with
-              scripts that build the inputs from open data. Fortran and Python.
-              <a href="https://beisekenovnail.github.io/icm-coastal-marsh-model/">Example map</a>
+              Simulate daily water levels, salinity, and water exchange in small coastal marshes. The repository
+              includes a modified ICM-Hydro model in Fortran and Python scripts for preparing inputs from public data.
+              <a href="https://beisekenovnail.github.io/icm-coastal-marsh-model/">Example output</a>,
+              <a href="https://github.com/beisekenovnail/icm-coastal-marsh-model#quick-start-run-the-example"
+                >quick start</a
+              >
             </p>
           </li>
           <li>
             <h3><a href="https://github.com/beisekenovnail/GPP-cleaner-and-detrend">GPP-cleaner-and-detrend</a></h3>
             <p>
-              Cleans tables of gross primary productivity of several gigabytes and removes the trend and season from
-              each pixel in three ways, without loading the whole file into memory. R.
+              Process large tables of gross primary productivity without loading the entire file into memory. The R
+              scripts provide three ways to remove trends and seasonal cycles from pixel time series.
             </p>
           </li>
           <li>
             <h3><a href="https://github.com/beisekenovnail/csv2xle">csv2xle</a></h3>
             <p>
-              Turns CSV exports of Solinst Levelogger water-level loggers back into .xle files when the originals are
-              gone. Python, with a Windows program.
+              Reconstruct Solinst Levelogger .xle files from exported CSV data. Available as a Python script and a
+              <a href="https://github.com/beisekenovnail/csv2xle/releases/latest">Windows program</a>.
             </p>
           </li>
         </ul>
       </section>
       <section>
-        <h2>Patent</h2>
+        <h2>Patent and registered software</h2>
         <p>
           Information Service System for Agro-Industrial Complex Using Precision Farming Technology for Growing Grain
           Crops. Republic of Kazakhstan patent of invention No. 36929, filed 14 June 2023, published 13 September 2024.
           Fourth of five inventors. The patent holder is D. Serikbayev East Kazakhstan Technical University.
         </p>
-      </section>
-      <section>
-        <h2>Registered programs</h2>
         <p>Twelve computer programs and databases registered for copyright in the Republic of Kazakhstan.</p>
         <div class="scroll">
           <table class="stack">
@@ -148,7 +151,7 @@
                 <th scope="col">Certificate</th>
                 <th scope="col">Program or database</th>
                 <th scope="col">Registered</th>
-                <th scope="col">Position</th>
+                <th scope="col">Author order</th>
               </tr>
             </thead>
             <tbody>
