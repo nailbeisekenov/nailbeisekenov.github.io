@@ -206,8 +206,34 @@ figcaption {
   height: auto;
   border-radius: 6px;
 }
-.intro h1 {
+.name {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
   margin-bottom: 0.2rem;
+}
+.name h1 {
+  margin-bottom: 0;
+}
+.say {
+  display: inline-flex;
+  flex: none;
+  padding: 0.5rem;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+.say path + path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+.say:hover,
+.say.playing {
+  color: var(--accent);
 }
 
 /* lists of papers, talks and so on */

@@ -24,6 +24,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/assets/site.css" />
     <script src="/assets/theme.js"></script>
+    <script src="/assets/name.js" defer></script>
     <script src="/assets/stats.js" defer></script>
     <script type="application/ld+json">
       {
@@ -74,7 +75,22 @@
       <section class="intro">
         <img src="/assets/img/nail-beisekenov.jpg" width="336" height="392" alt="Portrait of Nail Beisekenov" />
         <div>
-          <h1>Nail Beisekenov</h1>
+          <div class="name">
+            <h1>Nail Beisekenov</h1>
+            <button
+              class="say"
+              type="button"
+              data-src="/assets/audio/nail-beisekenov.mp3"
+              aria-label="Listen to how the name Nail Beisekenov is pronounced"
+              title="Listen to my name"
+              hidden
+            >
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor" />
+                <path d="M15.2 9.2a4 4 0 0 1 0 5.6M17.8 6.6a7.6 7.6 0 0 1 0 10.8" />
+              </svg>
+            </button>
+          </div>
           <p class="muted">Ph.D. student in Ecology and Conservation Biology<br />Texas A&amp;M University</p>
           <p>
             I use satellite data and machine learning to find where tidal wetlands have crossed a tipping point, and
