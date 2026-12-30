@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Freshwater and salinity in Hynes Bay · Nail Beisekenov</title>
+    <meta
+      name="description"
+      content="A model of a small marsh on Hynes Bay, Texas. It gives the water level, salinity, and temperature for each day from 2009 to November 2026. The map, code, and example data are open."
+    />
+    <link rel="canonical" href="https://nailbeisekenov.github.io/research/hynes-bay/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nail Beisekenov" />
+    <meta property="og:title" content="Freshwater and salinity in Hynes Bay · Nail Beisekenov" />
+    <meta
+      property="og:description"
+      content="A model of a small marsh on Hynes Bay, Texas. It gives the water level, salinity, and temperature for each day from 2009 to November 2026. The map, code, and example data are open."
+    />
+    <meta property="og:url" content="https://nailbeisekenov.github.io/research/hynes-bay/" />
+    <meta property="og:image" content="https://nailbeisekenov.github.io/assets/img/card-hynes-bay.jpg" />
+    <meta property="og:image:alt" content="Relief map of the marsh on Hynes Bay with modeled salinity in colors" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="/assets/img/icon-96.png" type="image/png" sizes="96x96" />
+    <link rel="icon" href="/assets/img/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/assets/site.css?v=2b121203" />
+    <script src="/assets/theme.js?v=216f6936"></script>
+
+    <script src="/assets/stats.js?v=499965f5" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Research",
+            "item": "https://nailbeisekenov.github.io/research/"
+          },
+          { "@type": "ListItem", "position": 2, "name": "Freshwater and salinity in Hynes Bay" }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="wrap wide">
+        <a class="brand" href="/">Nail Beisekenov</a>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/research/" aria-current="true">Research</a></li>
+            <li><a href="/publications/">Publications</a></li>
+            <li><a href="/software/">Data &amp; code</a></li>
+            <li><a href="/talks/">Talks</a></li>
+            <li><a href="/cv/">CV</a></li>
+          </ul>
+        </nav>
+        <button class="theme" type="button" hidden></button>
+      </div>
+    </header>
+    <main id="main" class="wrap wide project">
+      <p class="back">
+        <a href="/research/"><span aria-hidden="true">← </span>Research</a>
+      </p>
+      <h1>Freshwater and salinity in Hynes Bay</h1>
+      <p class="when">Ongoing, since 2026</p>
+      <ul class="go">
+        <li><a href="https://beisekenovnail.github.io/icm-coastal-marsh-model/">Open the map</a></li>
+        <li><a href="https://github.com/beisekenovnail/icm-coastal-marsh-model">Code and example data</a></li>
+      </ul>
+      <div class="two">
+        <figure>
+          <img
+            src="/assets/img/work/hynes-bay-map.webp?v=b715f217"
+            width="1200"
+            height="1527"
+            alt="Relief map of the whole marsh on Hynes Bay with its creeks and ponds. The colors go from blue inland, where the water is fresher, to red at the bay, where it is saltier."
+          />
+          <figcaption>
+            Modeled salinity on August 27, 2022, over the lidar relief of the marsh. Blue is fresher, red is saltier.
+          </figcaption>
+        </figure>
+        <div>
+          <h2>Question</h2>
+          <p>
+            Which parts of a small marsh stay fresh, and how far would a freshwater delivery spread? Most marshes have
+            few or no gauges, so measurements alone cannot answer this.
+          </p>
+          <h2>What I do</h2>
+          <p>
+            I divide the marsh on Hynes Bay, Texas, into 55 cells and simulate how water moves between them. The model
+            gives the water level, salinity, and temperature of every cell for each day from 2009 to November 2026. It
+            is a modified version of ICM-Hydro, which was built for Louisiana’s Coastal Master Plan.
+          </p>
+          <h2>What you can see</h2>
+          <p>
+            The map plays the results day by day. It shows where the marsh turns salty in dry years and which cells are
+            cut off from the bay. The model uses open data on tides, salinity, rain, and river flow. The code is open
+            too, so it can be set up for another marsh.
+          </p>
+        </div>
+      </div>
+      <h2>In the field</h2>
+      <figure class="field">
+        <div>
+          <img
+            src="/assets/img/field/kayak.webp?v=b7e46c76"
+            width="720"
+            height="960"
+            loading="lazy"
+            alt="Paddling an orange kayak along a wooded bayou"
+          /><img
+            src="/assets/img/field/tubes.webp?v=1e96bfdd"
+            width="720"
+            height="960"
+            loading="lazy"
+            alt="White tubes and a steel post in the bow of a kayak, with another kayak ahead"
+          /><img
+            src="/assets/img/field/logger.webp?v=e26005cf"
+            width="720"
+            height="960"
+            loading="lazy"
+            alt="A white tube standing in shallow water among marsh plants"
+          />
+        </div>
+        <figcaption>
+          Townsend Bayou, November 11, 2026. The white tubes hold loggers that record water level, temperature, and
+          salinity in the marsh.
+        </figcaption>
+      </figure>
+    </main>
+    <footer class="foot">
+      <div class="wrap wide">
+        <p>
+          Department of Ecology and Conservation Biology, Texas A&amp;M University<br />534 John Kimbrough Blvd, College
+          Station, Texas 77843
+        </p>
+        <ul class="inline">
+          <li><a href="mailto:beisekenovnail@tamu.edu">beisekenovnail@tamu.edu</a></li>
+          <li><a href="https://scholar.google.com/citations?user=dckvgbAAAAAJ&amp;hl=en">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0003-4014-2903">ORCID</a></li>
+          <li><a href="https://github.com/beisekenovnail">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/nail-beisekenov/">LinkedIn</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
