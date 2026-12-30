@@ -32,9 +32,10 @@
     li._tags = li.dataset.tags.split(", ");
     li._year = li.closest(".year").dataset.year;
     li._text = plain(
-      ["h3", ".who", ".where"]
+      ["h3", ".who", ".where", ".gist"]
         .map(function (s) {
-          return li.querySelector(s).textContent;
+          var e = li.querySelector(s);
+          return e ? e.textContent : "";
         })
         .concat(li._tags, li._year)
         .join(" ")

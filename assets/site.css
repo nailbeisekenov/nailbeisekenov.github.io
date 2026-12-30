@@ -1112,6 +1112,18 @@ body:has(.topic:modal) {
   color: var(--ink);
   font-weight: 650;
 }
+.pub .gist {
+  margin-top: 0.35rem;
+  color: var(--ink);
+}
+@media (min-width: 640px) {
+  .pub .gist {
+    margin-right: 13rem;
+  }
+}
+.pub .gist b {
+  font-weight: 650;
+}
 .pub .links {
   display: flex;
   flex-wrap: wrap;
