@@ -1592,32 +1592,6 @@ a.pic:hover img {
   }
 }
 
-/* A name on a group photo */
-.named {
-  position: relative;
-}
-.named span {
-  position: absolute;
-  top: 29.5%;
-  left: 77%;
-  transform: translate(-50%, -100%);
-  padding: 0.1rem 0.6rem;
-  border-radius: 999px;
-  background: #0a665d;
-  color: #fff;
-  font-size: 0.8rem;
-  white-space: nowrap;
-}
-.named span::after {
-  content: "";
-  position: absolute;
-  top: 100%;
-  left: 50%;
-  margin-left: -5px;
-  border: 5px solid transparent;
-  border-top-color: #0a665d;
-}
-
 /* Pictures next to the main papers */
 .pub {
   display: flow-root;
