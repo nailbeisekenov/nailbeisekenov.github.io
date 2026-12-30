@@ -1480,3 +1480,49 @@ a.pic:hover img {
     order: 0;
   }
 }
+
+/* Posters on the Talks page: a picture that opens in full size */
+.poster {
+  display: block;
+  width: fit-content;
+  margin-top: 0.9rem;
+  cursor: zoom-in;
+}
+.poster img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 27rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.poster:hover img {
+  border-color: var(--accent);
+}
+
+/* A name on a group photo */
+.named {
+  position: relative;
+}
+.named span {
+  position: absolute;
+  top: 29.5%;
+  left: 77%;
+  transform: translate(-50%, -100%);
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  background: #0a665d;
+  color: #fff;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.named span::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border: 5px solid transparent;
+  border-top-color: #0a665d;
+}
