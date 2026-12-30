@@ -7,7 +7,7 @@ var GOATCOUNTER_CODE = "beisekenovnail";
     return;
   document.querySelectorAll("a[href]").forEach(function (a) {
     var name = "";
-    if (/_CV\.pdf$/.test(a.pathname)) name = a.hasAttribute("download") ? "cv-download" : "cv-open";
+    if (/_CV(_short)?\.pdf$/.test(a.pathname)) name = /_short/.test(a.pathname) ? "cv-short" : "cv-open";
     else if (a.hostname === "tidal-tipping.com") name = "tide" + a.pathname;
     else if (a.hostname === "doi.org") name = "doi" + a.pathname;
     if (name) {
