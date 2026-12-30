@@ -1,6 +1,6 @@
-# nailbeisekenov.github.io
+# nailbeisekenov.com
 
-My personal website: https://nailbeisekenov.github.io
+My personal website: https://nailbeisekenov.com
 
 Static HTML, CSS and JavaScript. To preview it, run `python3 -m http.server 8317` in this folder.
 

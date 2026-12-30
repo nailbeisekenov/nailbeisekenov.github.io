@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nailbeisekenov.github.io/sitemap.xml
+Sitemap: https://nailbeisekenov.com/sitemap.xml

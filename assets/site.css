@@ -1104,8 +1104,7 @@ body:has(.topic:modal) {
   min-height: 1.7em;
 }
 .year,
-.books,
-.year + .credit {
+.books {
   margin-top: 2.5rem;
 }
 .pub p,
