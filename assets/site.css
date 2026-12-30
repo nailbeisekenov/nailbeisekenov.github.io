@@ -221,16 +221,30 @@ figcaption {
   height: auto;
   border-radius: 6px;
 }
+.intro p:last-child {
+  margin-bottom: 0;
+}
+.side {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
 .reach {
-  margin: 1rem 0 0;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  max-height: 10rem;
+  margin: 1rem 0 0.15rem;
   padding: 0;
   list-style: none;
+  font-size: 0.9rem;
+  line-height: 1.5;
 }
 .reach a {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
-  padding: 0.28rem 0;
+  gap: 0.5rem;
   color: var(--muted);
   text-decoration: none;
 }
@@ -239,6 +253,8 @@ figcaption {
 }
 .reach svg {
   flex: none;
+  width: 0.9rem;
+  height: 0.9rem;
 }
 .name {
   display: flex;
@@ -1316,11 +1332,11 @@ summary + p {
     width: 8.5rem;
   }
   .side {
-    display: flex;
-    align-items: center;
+    flex-direction: row;
     gap: 1.5rem;
   }
   .reach {
+    max-height: none;
     margin: 0;
   }
   .dated > li {
