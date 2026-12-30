@@ -307,11 +307,6 @@ figcaption {
   fill: var(--muted);
   font-size: 13px;
 }
-.series .head {
-  fill: var(--ink);
-  font-size: 14px;
-  font-weight: 650;
-}
 .series .grid {
   stroke: var(--line);
 }
