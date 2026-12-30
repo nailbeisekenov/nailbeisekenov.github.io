@@ -8,7 +8,8 @@
     years = all(".year");
   var out = document.getElementById("count"),
     reset = document.getElementById("reset"),
-    fields = ["q", "type", "role"];
+    books = document.getElementById("books"),
+    fields = ["q", "type", "role", "free"];
   var picked = { tags: [], year: "" };
 
   function plain(s) {
@@ -16,6 +17,16 @@
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase();
+  }
+  // the value of a field, empty for a box that is not ticked
+  function value(f, set) {
+    var e = form.elements[f],
+      box = e.type === "checkbox";
+    if (set !== undefined) {
+      if (box) e.checked = set === e.value;
+      else e.value = set;
+    }
+    return box && !e.checked ? "" : e.value.trim();
   }
   items.forEach(function (li) {
     li._tags = li.dataset.tags.split(", ");
@@ -83,7 +94,7 @@
   function apply(write) {
     var v = {};
     fields.forEach(function (f) {
-      v[f] = form.elements[f].value.trim();
+      v[f] = value(f);
     });
     var words = plain(v.q).split(/\s+/).filter(Boolean),
       n = 0,
@@ -98,6 +109,7 @@
           return li._tags.indexOf(t) >= 0;
         }) &&
         (!v.type || (v.type === "q1" ? "q1" in li.dataset : li.dataset.type === v.type)) &&
+        (!v.free || "free" in li.dataset) &&
         (!v.role || (" " + li.dataset.role + " ").indexOf(" " + v.role + " ") >= 0);
       if (ok) byYear[li._year] = (byYear[li._year] || 0) + 1;
       ok = ok && (!picked.year || li._year === picked.year);
@@ -135,6 +147,8 @@
       !fields.some(function (f) {
         return v[f];
       });
+    // the filters are for papers, so the books show only in the full list
+    books.hidden = !reset.hidden;
     if (write) {
       var p = new URLSearchParams();
       fields.forEach(function (f) {
@@ -151,7 +165,7 @@
 
   var start = new URLSearchParams(location.search);
   fields.forEach(function (f) {
-    if (start.get(f)) form.elements[f].value = start.get(f);
+    if (start.get(f)) value(f, start.get(f));
   });
   picked.tags = start.getAll("keyword").filter(function (t) {
     return total[t];
@@ -168,7 +182,7 @@
   });
   reset.addEventListener("click", function () {
     fields.forEach(function (f) {
-      form.elements[f].value = "";
+      value(f, "");
     });
     picked = { tags: [], year: "" };
     apply(true);

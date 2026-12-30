@@ -25,9 +25,9 @@
     <link rel="icon" href="/assets/img/icon-192.png" type="image/png" sizes="192x192" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="stylesheet" href="/assets/site.css?v=251ef753" />
+    <link rel="stylesheet" href="/assets/site.css?v=6aee27d6" />
     <script src="/assets/theme.js?v=216f6936"></script>
-    <script src="/assets/publications.js?v=8e2cbe38" defer></script>
+    <script src="/assets/publications.js?v=0e753252" defer></script>
     <script src="/assets/stats.js?v=04fbd777" defer></script>
   </head>
   <body>
@@ -54,6 +54,7 @@
         Search by title, author, or journal, or filter by topic, year, publication type, and authorship. View citations
         on <a href="https://scholar.google.com/citations?user=dckvgbAAAAAJ&amp;hl=en">Google Scholar</a> or
         <a href="/publications/beisekenov.bib" download>download all citations (.bib)</a>.
+        <a href="#books">Books and teaching materials</a> are at the end of the page.
       </p>
       <form class="filters" role="search" hidden>
         <label
@@ -76,6 +77,7 @@
             <option value="corresponding">Corresponding author</option>
           </select></label
         >
+        <label class="check"><input type="checkbox" name="free" value="1" />Free to read only</label>
       </form>
       <p class="count">
         <span id="count" role="status"></span
@@ -137,7 +139,7 @@
               ><button class="copy plain" type="button" hidden>Copy citation</button><span>Q1 journal</span>
             </p>
           </li>
-          <li class="pub" data-tags="Biomechanics" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Biomechanics" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3390/app16031554"
                 >A two-vector framework for MRI knee diagnostics: Fuzzy risk modeling, digital maturity, and
@@ -151,10 +153,18 @@
             <p class="where"><i>Applied Sciences</i>, 16(3), 1554.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/app16031554">doi:10.3390/app16031554</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-q1 data-tags="Materials, Waste recycling" data-type="Journal article" data-role="">
+          <li
+            class="pub"
+            data-free
+            data-q1
+            data-tags="Materials, Waste recycling"
+            data-type="Journal article"
+            data-role=""
+          >
             <h3>
               <a href="https://doi.org/10.3390/recycling11020039"
                 >Recovery of secondary metals and concrete modification from recycled PC electronic waste</a
@@ -167,11 +177,13 @@
             <p class="where"><i>Recycling</i>, 11(2), 39.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/recycling11020039">doi:10.3390/recycling11020039</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Q1 journal</span>
+              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Q1 journal</span
+              ><span class="free">Free to read</span>
             </p>
           </li>
           <li
             class="pub"
+            data-free
             data-tags="Kazakhstan, Machine learning, Soils"
             data-type="Journal article"
             data-role="corresponding"
@@ -186,7 +198,8 @@
             <p class="where"><i>Applied Sciences</i>, 16(1), 431.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/app16010431">doi:10.3390/app16010431</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Corresponding author</span>
+              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Corresponding author</span
+              ><span class="free">Free to read</span>
             </p>
           </li>
         </ol>
@@ -196,6 +209,7 @@
         <ol class="list">
           <li
             class="pub"
+            data-free
             data-q1
             data-tags="Machine learning, Remote sensing, Soils"
             data-type="Journal article"
@@ -215,10 +229,17 @@
               <a href="https://doi.org/10.1016/j.atech.2025.101036">doi:10.1016/j.atech.2025.101036</a
               ><button class="copy plain" type="button" hidden>Copy citation</button
               ><span>First and corresponding author</span
-              ><span>Student Outstanding Paper Award, Niigata University, 2025</span><span>Q1 journal</span>
+              ><span>Student Outstanding Paper Award, Niigata University, 2025</span><span>Q1 journal</span
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Biomechanics, Machine learning" data-type="Journal article" data-role="first">
+          <li
+            class="pub"
+            data-free
+            data-tags="Biomechanics, Machine learning"
+            data-type="Journal article"
+            data-role="first"
+          >
             <h3>
               <a href="https://doi.org/10.3390/jfb16050168"
                 >Analysis of biomechanical characteristics of bone tissues using a Bayesian neural network: A narrative
@@ -229,10 +250,11 @@
             <p class="where"><i>Journal of Functional Biomaterials</i>, 16(5), 168.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/jfb16050168">doi:10.3390/jfb16050168</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button><span>First author</span>
+              ><button class="copy plain" type="button" hidden>Copy citation</button><span>First author</span
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Biomechanics" data-type="Journal article" data-role="first">
+          <li class="pub" data-free data-tags="Biomechanics" data-type="Journal article" data-role="first">
             <h3>
               <a href="https://doi.org/10.3390/jfb16090350"
                 >Data-driven design and additive manufacturing of patient-specific lattice titanium scaffolds for
@@ -246,11 +268,13 @@
             <p class="where"><i>Journal of Functional Biomaterials</i>, 16(9), 350.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/jfb16090350">doi:10.3390/jfb16090350</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button><span>First author</span>
+              ><button class="copy plain" type="button" hidden>Copy citation</button><span>First author</span
+              ><span class="free">Free to read</span>
             </p>
           </li>
           <li
             class="pub"
+            data-free
             data-q1
             data-tags="Coasts and lakes, Kazakhstan, Remote sensing"
             data-type="Journal article"
@@ -268,10 +292,11 @@
             <p class="where"><i>GeoJournal of Tourism and Geosites</i>, 59(2), 998–1007.</p>
             <p class="links">
               <a href="https://doi.org/10.30892/gtg.59243-1475">doi:10.30892/gtg.59243-1475</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Q1 journal</span>
+              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Q1 journal</span
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Biomechanics" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Biomechanics" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3390/app15062991"
                 >Mathematical modeling and biomechanical analysis of a derotation plate for treating complex hip
@@ -285,10 +310,11 @@
             <p class="where"><i>Applied Sciences</i>, 15, 2991.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/app15062991">doi:10.3390/app15062991</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Materials" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Materials" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3390/app15147737"
                 >Additive manufacturing as an alternative to core sampling in concrete strength assessment</a
@@ -301,10 +327,11 @@
             <p class="where"><i>Applied Sciences</i>, 15(14), 7737.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/app15147737">doi:10.3390/app15147737</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Materials" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Materials" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3390/inorganics13070212"
                 >Synthesis and characterization of a water-soluble nanomaterial via deep nitration of light fullerene
@@ -318,10 +345,11 @@
             <p class="where"><i>Inorganics</i>, 13(7), 212.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/inorganics13070212">doi:10.3390/inorganics13070212</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Materials, Waste recycling" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Materials, Waste recycling" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3303/CET25120083"
                 >Integration of thermal power plant ash and slag waste into the production of aerated concrete</a
@@ -334,10 +362,11 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 120, 493–498.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET25120083">doi:10.3303/CET25120083</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Materials, Waste recycling" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Materials, Waste recycling" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3303/CET25120081"
                 >Study on the potential use of plastics from electronic waste to produce construction materials with
@@ -351,10 +380,11 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 120, 481–486.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET25120081">doi:10.3303/CET25120081</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Materials, Waste recycling" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Materials, Waste recycling" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3303/CET25120082"
                 >Utilisation of silicate-containing waste in the production of high-density concrete</a
@@ -367,7 +397,8 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 120, 487–492.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET25120082">doi:10.3303/CET25120082</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
         </ol>
@@ -377,6 +408,7 @@
         <ol class="list">
           <li
             class="pub"
+            data-free
             data-tags="Farming, Machine learning"
             data-type="Journal article"
             data-role="first corresponding"
@@ -392,11 +424,12 @@
             <p class="links">
               <a href="https://doi.org/10.3390/app14020511">doi:10.3390/app14020511</a
               ><button class="copy plain" type="button" hidden>Copy citation</button
-              ><span>First and corresponding author</span>
+              ><span>First and corresponding author</span><span class="free">Free to read</span>
             </p>
           </li>
           <li
             class="pub"
+            data-free
             data-q1
             data-tags="Land use, Machine learning, Remote sensing"
             data-type="Journal article"
@@ -412,10 +445,11 @@
             <p class="where"><i>Discover Sustainability</i>, 5, 478.</p>
             <p class="links">
               <a href="https://doi.org/10.1007/s43621-024-00625-4">doi:10.1007/s43621-024-00625-4</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Q1 journal</span>
+              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Q1 journal</span
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Materials, Waste recycling" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Materials, Waste recycling" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3390/su17010073"
                 >Physical–mechanical and microstructural properties of non-autoclaved aerated concrete with ash-and-slag
@@ -429,11 +463,13 @@
             <p class="where"><i>Sustainability</i>, 17(1), 73.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/su17010073">doi:10.3390/su17010073</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
           <li
             class="pub"
+            data-free
             data-tags="Machine learning, Materials, Waste recycling"
             data-type="Journal article"
             data-role=""
@@ -450,10 +486,17 @@
             <p class="where"><i>Frontiers in Materials</i>, 11.</p>
             <p class="links">
               <a href="https://doi.org/10.3389/fmats.2024.1481871">doi:10.3389/fmats.2024.1481871</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Kazakhstan, Machine learning, Soils" data-type="Journal article" data-role="">
+          <li
+            class="pub"
+            data-free
+            data-tags="Kazakhstan, Machine learning, Soils"
+            data-type="Journal article"
+            data-role=""
+          >
             <h3>
               <a href="https://doi.org/10.1007/s12524-024-02080-0"
                 >Soil erosion prediction in western Kazakhstan through deep learning with a neural network approach to
@@ -467,11 +510,13 @@
             <p class="where"><i>Journal of the Indian Society of Remote Sensing</i>, 53(4), 1215–1226.</p>
             <p class="links">
               <a href="https://doi.org/10.1007/s12524-024-02080-0">doi:10.1007/s12524-024-02080-0</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
           <li
             class="pub"
+            data-free
             data-tags="Kazakhstan, Land use, Machine learning, Remote sensing"
             data-type="Journal article"
             data-role=""
@@ -489,10 +534,11 @@
             <p class="where"><i>Sustainability</i>, 16(14), 6144.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/su16146144">doi:10.3390/su16146144</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Waste recycling" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Waste recycling" data-type="Journal article" data-role="">
             <h3><a href="https://doi.org/10.3303/CET24114048">New approaches to recycling plastic e-waste</a></h3>
             <p class="who">
               Kulenova, N. A., Sadenova, M. A., Babenko, A. S., Yeleukenov, M., <strong>Beisekenov, N. A.</strong>,
@@ -501,10 +547,11 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 114, 283–288.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET24114048">doi:10.3303/CET24114048</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Climate, Farming, Kazakhstan" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Climate, Farming, Kazakhstan" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3303/CET24109077"
                 >Decarbonisation strategies for sustainable agricultural development in Kazakhstan</a
@@ -517,7 +564,8 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 109, 457–462.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET24109077">doi:10.3303/CET24109077</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
         </ol>
@@ -527,6 +575,7 @@
         <ol class="list">
           <li
             class="pub"
+            data-free
             data-tags="Crop yields, Kazakhstan, Machine learning, Remote sensing"
             data-type="Journal article"
             data-role=""
@@ -541,10 +590,18 @@
             <p class="where"><i>Agriculture</i>, 13(6), 1195.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/agriculture13061195">doi:10.3390/agriculture13061195</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-q1 data-tags="Climate, Remote sensing" data-type="Journal article" data-role="">
+          <li
+            class="pub"
+            data-free
+            data-q1
+            data-tags="Climate, Remote sensing"
+            data-type="Journal article"
+            data-role=""
+          >
             <h3>
               <a href="https://doi.org/10.3390/rs15215160"
                 >Empowering climate resilience: Leveraging cloud computing and big data for Community Climate Change
@@ -557,10 +614,11 @@
             <p class="where"><i>Remote Sensing</i>, 15(21), 5160.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/rs15215160">doi:10.3390/rs15215160</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Q1 journal</span>
+              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Q1 journal</span
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-q1 data-tags="Farming" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-q1 data-tags="Farming" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3390/plants12223892"
                 >Innovative approaches for improving the quality and resilience of spring barley seeds: The role of
@@ -571,10 +629,11 @@
             <p class="where"><i>Plants</i>, 12(22), 3892.</p>
             <p class="links">
               <a href="https://doi.org/10.3390/plants12223892">doi:10.3390/plants12223892</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Q1 journal</span>
+              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Q1 journal</span
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Kazakhstan, Remote sensing" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Kazakhstan, Remote sensing" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.52939/ijg.v19i11.2923"
                 >Analysis of crop spectral reflectance at the croplands in Eastern Kazakhstan using satellite imagery</a
@@ -584,7 +643,8 @@
             <p class="where"><i>International Journal of Geoinformatics</i>, 19(11), 45–53.</p>
             <p class="links">
               <a href="https://doi.org/10.52939/ijg.v19i11.2923">doi:10.52939/ijg.v19i11.2923</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
           <li class="pub" data-tags="Remote sensing" data-type="Conference paper" data-role="">
@@ -606,7 +666,7 @@
               ><button class="copy plain" type="button" hidden>Copy citation</button> <span>Conference paper</span>
             </p>
           </li>
-          <li class="pub" data-tags="Farming" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Farming" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3303/CET23103009">Integrated monitoring system for growing grain crops</a>
             </h3>
@@ -616,10 +676,11 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 103, 49–54.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET23103009">doi:10.3303/CET23103009</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Crop yields, Remote sensing" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Crop yields, Remote sensing" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.15688/mpcm.jvolsu.2023.3.5"
                 >Mathematical modeling of crop yield forecast based on field monitoring and remote sensing data</a
@@ -629,10 +690,17 @@
             <p class="where"><i>Mathematical Physics and Computer Simulation</i>, 26(3), 56–75.</p>
             <p class="links">
               <a href="https://doi.org/10.15688/mpcm.jvolsu.2023.3.5">doi:10.15688/mpcm.jvolsu.2023.3.5</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button><span>In Russian</span>
+              ><button class="copy plain" type="button" hidden>Copy citation</button><span>In Russian</span
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Kazakhstan, Land use, Remote sensing" data-type="Journal article" data-role="">
+          <li
+            class="pub"
+            data-free
+            data-tags="Kazakhstan, Land use, Remote sensing"
+            data-type="Journal article"
+            data-role=""
+          >
             <h3>
               <a href="https://doi.org/10.3303/CET23103008"
                 >Assessing the cost-effectiveness of using remotely sensed data in agriculture for sustainable land
@@ -646,7 +714,8 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 103, 43–48.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET23103008">doi:10.3303/CET23103008</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
           <li
@@ -671,7 +740,13 @@
               ><button class="copy plain" type="button" hidden>Copy citation</button><span>In Russian</span>
             </p>
           </li>
-          <li class="pub" data-tags="Farming, Remote sensing" data-type="Journal article" data-role="corresponding">
+          <li
+            class="pub"
+            data-free
+            data-tags="Farming, Remote sensing"
+            data-type="Journal article"
+            data-role="corresponding"
+          >
             <h3>
               <a href="https://doi.org/10.3303/CET2398041"
                 >Study of unmanned aerial vehicle sensors for practical remote application of Earth sensing in
@@ -685,10 +760,11 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 98, 243–248.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET2398041">doi:10.3303/CET2398041</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Corresponding author</span>
+              ><button class="copy plain" type="button" hidden>Copy citation</button><span>Corresponding author</span
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Farming, Soils" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Farming, Soils" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3303/CET2398040"
                 >Investigation of the ability of experimental agroecological systems to restore fertility</a
@@ -700,7 +776,8 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 98, 237–242.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET2398040">doi:10.3303/CET2398040</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
         </ol>
@@ -708,7 +785,7 @@
       <section class="year" data-year="2022">
         <h2>2022</h2>
         <ol class="list">
-          <li class="pub" data-tags="Crop yields, Remote sensing" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Crop yields, Remote sensing" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3303/CET2292116"
                 >Forecasting crop yields based on Earth remote sensing methods</a
@@ -718,10 +795,11 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 92, 691–696.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET2292116">doi:10.3303/CET2292116</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Crop yields, Remote sensing" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Crop yields, Remote sensing" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3303/CET2294003"
                 >Modelling of forecasting crop yields based on Earth remote sensing data and remote sensing methods</a
@@ -734,10 +812,11 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 94, 19–24.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET2294003">doi:10.3303/CET2294003</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Biomechanics" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Biomechanics" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3303/CET2294132"
                 >Modeling and manufacturing of individual implants for traumatology and orthopedics</a
@@ -750,11 +829,13 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 94, 793–798.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET2294132">doi:10.3303/CET2294132</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
           <li
             class="pub"
+            data-free
             data-tags="Crop yields, Machine learning, Remote sensing"
             data-type="Journal article"
             data-role=""
@@ -772,10 +853,17 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 94, 697–702.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET2294116">doi:10.3303/CET2294116</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Kazakhstan, Land use, Remote sensing" data-type="Journal article" data-role="">
+          <li
+            class="pub"
+            data-free
+            data-tags="Kazakhstan, Land use, Remote sensing"
+            data-type="Journal article"
+            data-role=""
+          >
             <h3>
               <a href="https://doi.org/10.3303/CET2294206"
                 >Efficiency of using Earth remote sensing data for the rational use of agricultural land</a
@@ -787,11 +875,13 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 94, 1237–1242.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET2294206">doi:10.3303/CET2294206</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
           <li
             class="pub"
+            data-free
             data-tags="Climate, Crop yields, Farming, Kazakhstan, Remote sensing"
             data-type="Journal article"
             data-role=""
@@ -809,7 +899,8 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 96, 415–420.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET2296070">doi:10.3303/CET2296070</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
           <li class="pub" data-tags="Farming" data-type="Journal article" data-role="">
@@ -829,7 +920,7 @@
               ><button class="copy plain" type="button" hidden>Copy citation</button><span>In Russian</span>
             </p>
           </li>
-          <li class="pub" data-tags="Waste recycling" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Waste recycling" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3303/CET2294189"
                 >Application of probabilistic-deterministic method for experiment planning of hydrometallurgical
@@ -843,10 +934,11 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 94, 1135–1140.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET2294189">doi:10.3303/CET2294189</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Farming" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Farming" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3303/CET2294145"
                 >Analysis of process modeling in modern software program to support “Smart” agriculture</a
@@ -859,7 +951,8 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 94, 871–876.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET2294145">doi:10.3303/CET2294145</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
         </ol>
@@ -923,6 +1016,7 @@
           </li>
           <li
             class="pub"
+            data-free
             data-tags="Farming, Kazakhstan, Machine learning, Remote sensing"
             data-type="Journal article"
             data-role="first corresponding"
@@ -937,10 +1031,10 @@
             <p class="links">
               <a href="https://doi.org/10.3303/CET2188203">doi:10.3303/CET2188203</a
               ><button class="copy plain" type="button" hidden>Copy citation</button
-              ><span>First and corresponding author</span>
+              ><span>First and corresponding author</span><span class="free">Free to read</span>
             </p>
           </li>
-          <li class="pub" data-tags="Crop yields, Kazakhstan" data-type="Journal article" data-role="">
+          <li class="pub" data-free data-tags="Crop yields, Kazakhstan" data-type="Journal article" data-role="">
             <h3>
               <a href="https://doi.org/10.3303/CET2188204"
                 >Mathematical modelling in crop production to predict crop yields</a
@@ -953,16 +1047,55 @@
             <p class="where"><i>Chemical Engineering Transactions</i>, 88, 1225–1230.</p>
             <p class="links">
               <a href="https://doi.org/10.3303/CET2188204">doi:10.3303/CET2188204</a
-              ><button class="copy plain" type="button" hidden>Copy citation</button>
+              ><button class="copy plain" type="button" hidden>Copy citation</button
+              ><span class="free">Free to read</span>
             </p>
           </li>
         </ol>
       </section>
+
       <p class="muted credit">
         Q1 journal: in the top quarter of at least one subject by
         <a href="https://www.scimagojr.com/">SCImago Journal Rank</a> in the year of publication, or in 2025 for papers
         from 2026.
       </p>
+      <section class="books" id="books">
+        <h2>Books and teaching materials</h2>
+        <ol class="list">
+          <li>
+            <h3>
+              Theory and practice of introducing Earth remote sensing technologies to improve agricultural management,
+              on the example of crop production in East Kazakhstan
+            </h3>
+            <p class="who">
+              Sadenova, M. A., <strong>Beisekenov, N. A.</strong>, Kulenova, N. A., Asangaliyev, E. A., &amp;
+              Shaimardanova, B. Kh.
+            </p>
+            <p class="where">
+              Monograph, in Russian. Ust-Kamenogorsk: VKPK ARGO, 2023, 128 pp. ISBN 978-601-7685-55-3.
+            </p>
+            <p>Author, with M. A. Sadenova, of sections 2 and 4.</p>
+          </li>
+          <li>
+            <h3>Prospects for the use of “smart” agriculture in East Kazakhstan</h3>
+            <p class="who">
+              Sadenova, M. A., Shaimardanov, Zh. K., Shaimardanova, B. Kh., <strong>Beisekenov, N. A.</strong>,
+              Kulenova, N. A., Apshikur, B., Rakhymberdina, M. Ye., Toguzova, M. M., &amp; Asangaliyev, E. A.
+            </p>
+            <p class="where">Monograph, in Russian. Ust-Kamenogorsk: VKPK ARGO, 2023. ISBN 978-601-7685-53-9.</p>
+            <p>Author of section 3.</p>
+          </li>
+          <li>
+            <h3>Processing of Earth remote sensing data</h3>
+            <p class="who">Uvaliyeva, I. M., Sadenova, M. A., &amp; <strong>Beisekenov, N. A.</strong></p>
+            <p class="where">
+              Electronic manual, in Russian. D. Serikbayev East Kazakhstan Technical University, 2023. Copyright
+              certificate No. 38555.
+            </p>
+            <p>Used in the University’s teaching since September 1, 2023.</p>
+          </li>
+        </ol>
+      </section>
     </main>
     <footer class="foot">
       <div class="wrap">

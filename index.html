@@ -25,9 +25,10 @@
     <link rel="icon" href="/assets/img/icon-192.png" type="image/png" sizes="192x192" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="stylesheet" href="/assets/site.css?v=251ef753" />
+    <link rel="stylesheet" href="/assets/site.css?v=6aee27d6" />
     <script src="/assets/theme.js?v=216f6936"></script>
     <script src="/assets/name.js?v=06d81a92" defer></script>
+    <script src="/assets/compare.js?v=cfb6724b" defer></script>
     <script src="/assets/stats.js?v=04fbd777" defer></script>
     <script type="application/ld+json">
       {
@@ -134,33 +135,56 @@
 
       <section>
         <h2>Recent updates</h2>
-        <a class="feature" href="/research/#tide"
-          ><div>
+        <div class="feature">
+          <div>
             <h3>One marsh after Hurricane Ike</h3>
             <p>
               The storm passed this marsh in Louisiana in 2008. Its plant productivity fell by more than two-thirds and
               stayed low through 2024.
             </p>
-            <span class="more">See the full example<span aria-hidden="true">→</span></span>
+            <svg class="series" viewBox="0 0 240 142" aria-hidden="true">
+              <text class="head" x="0" y="12">Plant productivity</text>
+              <path class="grid" d="M0 118H240" />
+              <path
+                class="area"
+                d="M6.0,54.5 15.8,54.9 25.7,53.5 35.5,47.9 45.3,47.9 55.1,42.0 65.0,47.0 74.8,50.1 84.6,104.2 94.4,94.5 104.3,94.5 114.1,97.6 123.9,98.9 133.7,101.3 143.6,100.3 153.4,102.9 163.2,97.6 173.0,89.0 182.9,90.6 192.7,97.2 202.5,96.6 212.3,90.3 222.2,88.1 232.0,105.2V118H6Z"
+              />
+              <path class="ref" d="M79.7 28V118" />
+              <text x="85.7" y="42">Hurricane Ike</text>
+              <path
+                class="line"
+                d="M6.0,54.5 15.8,54.9 25.7,53.5 35.5,47.9 45.3,47.9 55.1,42.0 65.0,47.0 74.8,50.1 84.6,104.2 94.4,94.5 104.3,94.5 114.1,97.6 123.9,98.9 133.7,101.3 143.6,100.3 153.4,102.9 163.2,97.6 173.0,89.0 182.9,90.6 192.7,97.2 202.5,96.6 212.3,90.3 222.2,88.1 232.0,105.2"
+              />
+              <text x="0" y="135">2001</text>
+              <text x="240" y="135" text-anchor="end">2024</text>
+              <circle cx="232" cy="105.2" r="4" />
+            </svg>
+            <a class="more" href="/research/#site">See the full example<span aria-hidden="true">→</span></a>
           </div>
-          <svg class="series" viewBox="0 0 240 142" aria-hidden="true">
-            <text class="head" x="0" y="12">Plant productivity</text>
-            <path class="grid" d="M0 118H240" />
-            <path
-              class="area"
-              d="M6.0,54.5 15.8,54.9 25.7,53.5 35.5,47.9 45.3,47.9 55.1,42.0 65.0,47.0 74.8,50.1 84.6,104.2 94.4,94.5 104.3,94.5 114.1,97.6 123.9,98.9 133.7,101.3 143.6,100.3 153.4,102.9 163.2,97.6 173.0,89.0 182.9,90.6 192.7,97.2 202.5,96.6 212.3,90.3 222.2,88.1 232.0,105.2V118H6Z"
-            />
-            <path class="ref" d="M79.7 28V118" />
-            <text x="85.7" y="42">Hurricane Ike</text>
-            <path
-              class="line"
-              d="M6.0,54.5 15.8,54.9 25.7,53.5 35.5,47.9 45.3,47.9 55.1,42.0 65.0,47.0 74.8,50.1 84.6,104.2 94.4,94.5 104.3,94.5 114.1,97.6 123.9,98.9 133.7,101.3 143.6,100.3 153.4,102.9 163.2,97.6 173.0,89.0 182.9,90.6 192.7,97.2 202.5,96.6 212.3,90.3 222.2,88.1 232.0,105.2"
-            />
-            <text x="0" y="135">2001</text>
-            <text x="240" y="135" text-anchor="end">2024</text>
-            <circle cx="232" cy="105.2" r="4" /></svg
-          ><img src="/assets/img/tide-site.webp?v=5085ac0c" width="1040" height="780" alt=""
-        /></a>
+          <figure class="compare">
+            <div class="shots">
+              <div class="before">
+                <img
+                  src="/assets/img/ike-2007.webp?v=5f650f70"
+                  width="960"
+                  height="960"
+                  loading="lazy"
+                  alt="Aerial photo of the marsh in 2007. Plants cover most of the view."
+                /><span>2007</span>
+              </div>
+              <div class="after">
+                <img
+                  src="/assets/img/ike-2019.webp?v=d2f029b8"
+                  width="960"
+                  height="960"
+                  loading="lazy"
+                  alt="The same marsh in July 2019. A large part of it is open water."
+                /><span>July 2019</span>
+              </div>
+            </div>
+            <figcaption>Drag the line to compare. Aerial photos: USDA, colors adjusted.</figcaption>
+          </figure>
+        </div>
         <ul class="list dated">
           <li>
             <span class="when">Dec 2026</span>
