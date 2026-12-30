@@ -221,6 +221,25 @@ figcaption {
   height: auto;
   border-radius: 6px;
 }
+.reach {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.reach a {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.28rem 0;
+  color: var(--muted);
+  text-decoration: none;
+}
+.reach a:hover {
+  color: var(--accent);
+}
+.reach svg {
+  flex: none;
+}
 .name {
   display: flex;
   align-items: center;
@@ -249,9 +268,6 @@ figcaption {
 .say:hover,
 .say.playing {
   color: var(--accent);
-}
-.mail {
-  margin-bottom: 0.2rem;
 }
 .pair {
   display: grid;
@@ -1298,6 +1314,14 @@ summary + p {
   }
   .intro img {
     width: 8.5rem;
+  }
+  .side {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .reach {
+    margin: 0;
   }
   .dated > li {
     grid-template-columns: minmax(0, 1fr);
