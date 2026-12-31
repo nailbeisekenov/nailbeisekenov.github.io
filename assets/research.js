@@ -1,12 +1,13 @@
 // Each topic opens in its own window. Without this script the topics follow the cards as plain text.
 (function () {
-  // TIDE and Hynes Bay moved to their own pages, old links to their windows still work
+  // Some topics moved to their own pages, old links to their windows still work
   var moved = {
     tide: "tide/",
     site: "tide/#site",
     lost: "tide/#lost",
     forecasts: "tide/#forecasts",
     "hynes-bay": "hynes-bay/",
+    "sentinel-2": "sentinel-2/",
   }[location.hash.slice(1)];
   if (moved) return location.replace("/research/" + moved);
   var topics = [].slice.call(document.querySelectorAll(".topic"));

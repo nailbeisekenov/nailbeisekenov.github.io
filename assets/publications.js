@@ -150,6 +150,10 @@
       });
     // the filters are for papers, so the books show only in the full list
     books.hidden = !reset.hidden;
+    // no links to the parts that the filters hide
+    all(".jump a").forEach(function (a) {
+      a.parentNode.hidden = document.getElementById(a.hash.slice(1)).hidden;
+    });
     if (write) {
       var p = new URLSearchParams();
       fields.forEach(function (f) {

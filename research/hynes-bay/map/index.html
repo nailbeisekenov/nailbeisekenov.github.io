@@ -1,6 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hynes Bay · model results</title>
+<meta name="description" content="An interactive map of a marsh on Hynes Bay, Texas, with the modeled water level, salinity, and temperature from 2010 to November 2026.">
 <link rel="canonical" href="https://nailbeisekenov.com/research/hynes-bay/map/">
 <link rel="icon" href="/favicon.ico">
 <style>
@@ -589,7 +590,7 @@ $("play").onclick=$("splay").onclick=play;$("speed").onchange=()=>{if(timer){pla
 addEventListener("keydown",e=>{if(e.target.tagName=="INPUT"||e.target.tagName=="SELECT")return;if(e.code=="Space"){e.preventDefault();play()}else if(e.key=="ArrowLeft")step(-1);else if(e.key=="ArrowRight")step(1)});
 addEventListener("resize",resize);hs.onload=draw;
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)draw()});addEventListener("focus",draw);   // repaint tiles that arrived while the tab was hidden
-loadDS(ds,()=>{pickDate(null,[]);sel="all";setupVars();resize();setTimeout(loadLidar,300)});   // the fine lidar loads in the background
+loadDS(ds,()=>{pickDate(null,[]);sel="all";setupVars();resize();if(matchMedia("(hover:hover)").matches)cv.addEventListener("mousemove",loadLidar,{once:true})});   // the fine lidar loads when it is needed
 </script>
 <script>
 // ---- phones: one window at a time, the marsh between the bar and the chart, touch

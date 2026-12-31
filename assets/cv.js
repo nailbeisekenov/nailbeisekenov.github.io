@@ -11,7 +11,11 @@
   set();
   small.addEventListener("change", set);
   function jump() {
-    if (location.hash === "#text") text.open = true;
+    var target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (!target || !text.contains(target)) return;
+    var closed = !text.open;
+    text.open = true;
+    if (closed && target !== text) target.scrollIntoView();
   }
   jump();
   addEventListener("hashchange", jump);
