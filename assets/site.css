@@ -1656,33 +1656,28 @@ a.thumb:hover img {
 #field-work {
   margin-top: 2.5rem;
 }
+#field-work {
+  container-type: inline-size;
+}
 .snaps {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.25rem 1rem;
 }
-.snaps li {
-  display: grid;
-  grid-row: span 2;
-  grid-template-rows: subgrid;
-  row-gap: 0.4rem;
-}
-.snaps a {
-  position: relative;
-  aspect-ratio: 3 / 4;
-}
 .snaps .land {
   grid-column: span 2;
 }
-.snaps .land a {
-  aspect-ratio: auto;
-}
 .snaps img {
-  position: absolute;
+  display: block;
   width: 100%;
-  height: 100%;
+  height: calc((100cqw - 3rem) / 3);
   object-fit: cover;
   border-radius: 8px;
+}
+.snaps .when {
+  display: block;
+  margin-top: 0.4rem;
+  text-wrap: balance;
 }
 .snaps .when,
 #field-work > p {
@@ -1698,8 +1693,11 @@ a.thumb:hover img {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem 0.75rem;
   }
-  .snaps .land a {
-    aspect-ratio: 3 / 2;
+  .snaps img {
+    height: calc((100cqw - 0.75rem) * 2 / 3);
+  }
+  .snaps .land img {
+    height: calc(100cqw * 2 / 3);
   }
 }
 .zoom {
