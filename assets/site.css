@@ -1850,19 +1850,57 @@ a.thumb:hover img {
 @media (max-width: 600px) {
   .books ul {
     grid-template-columns: 1fr;
+    gap: 1.1rem;
   }
   .books li {
     display: flow-root;
   }
   .books .zoom {
     float: right;
-    width: 7.5rem;
-    margin: 0.3rem 0 0.4rem 0.9rem;
+    width: 6.25rem;
+    margin: 0.1rem 0 0 0.9rem;
   }
   .books img {
     margin: 0;
   }
+  .books p {
+    margin-top: 0.2rem;
+  }
   .books details {
     clear: both;
+  }
+  .books + form {
+    margin-top: 2rem;
+  }
+  /* years in one line, topics in one line that can be swiped */
+  .years {
+    flex-wrap: nowrap;
+    gap: 2.2vw;
+    font-size: clamp(0.8rem, 4vw, 1rem);
+  }
+  .tags {
+    flex-wrap: nowrap;
+    margin-inline: -1.125rem;
+    padding: 4px 1.125rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .tags button {
+    flex: none;
+  }
+}
+/* the file and the full reference of a book share one line */
+@media (min-width: 350px) and (max-width: 600px) {
+  .books li > p:nth-of-type(2) {
+    position: relative;
+    z-index: 1;
+    width: fit-content;
+  }
+  .books details {
+    margin-top: calc(-1lh - 0.55rem);
+  }
+  .books summary {
+    width: fit-content;
+    margin-left: auto;
   }
 }

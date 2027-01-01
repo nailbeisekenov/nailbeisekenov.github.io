@@ -220,4 +220,7 @@
     });
   });
   apply(false);
+  // on a phone the topics are one line that scrolls: show the one from the address
+  var on = form.querySelector('.tags [aria-pressed="true"]');
+  if (on) on.parentNode.scrollLeft = on.getBoundingClientRect().left - form.getBoundingClientRect().left;
 })();
