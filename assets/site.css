@@ -1773,7 +1773,8 @@ a.thumb:hover img {
 .snaps .land {
   grid-column: span 2;
 }
-.snaps img {
+.snaps img,
+.snaps video {
   display: block;
   width: 100%;
   height: calc((100cqw - 3rem) / 3);
@@ -1785,7 +1786,22 @@ a.thumb:hover img {
   margin-top: 0.4rem;
   text-wrap: balance;
 }
+.clip {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.snaps .note {
+  align-self: center;
+}
+.snaps .note p {
+  margin-top: 0.4rem;
+}
 .snaps .when,
+.snaps .note p,
 #field-work > p {
   color: var(--muted);
   font-size: 0.93rem;
@@ -1802,7 +1818,8 @@ a.thumb:hover img {
   .snaps img {
     height: calc((100cqw - 0.75rem) * 2 / 3);
   }
-  .snaps .land img {
+  .snaps .land img,
+  .snaps video {
     height: calc(100cqw * 2 / 3);
   }
 }
