@@ -1628,8 +1628,28 @@ a.pic:hover img {
 .gpp {
   stroke-width: 1;
 }
-.gpp .b {
+.fig .b {
   stroke: var(--mid);
+}
+.dots {
+  stroke-width: 3.4;
+}
+.heron .leg {
+  stroke-width: 5;
+}
+.heron .neck {
+  stroke-width: 11;
+}
+.heron .body {
+  fill: var(--accent);
+  stroke: none;
+}
+.heron .beak {
+  fill: var(--mid);
+  stroke: none;
+}
+.heron .grass {
+  opacity: 0.55;
 }
 .files text {
   text-anchor: middle;
